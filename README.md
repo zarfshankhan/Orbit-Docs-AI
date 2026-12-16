@@ -365,4 +365,3 @@ Add the screenshots to your final assignment ZIP.
 
 ## 14. Detail
 **Name:** Zarfshan Attiq Khan
-**Github link:** 
